@@ -10,7 +10,6 @@
 - 📫 Reach me at **jacobtalat222@gmail.com**
 - ⚡ Fun fact: **I placed 4th out of 60+ projects in a university competition judged by an IBM representative**
 - 👨‍💻 Check out my projects at **[resume.jacobmoawad.fun](https://resume.jacobmoawad.fun)**
-- 📄 View my resume at **[resume.jacobmoawad.fun/resume/Jacob_Moawad.pdf](https://resume.jacobmoawad.fun/resume/Jacob_Moawad.pdf)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
