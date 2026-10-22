@@ -1,6 +1,6 @@
 # Hi 👋, I'm Jacob Moawad
 
-### Full-Stack Developer | Computer Science Student at NJIT
+### Full-Stack Developer 
 
 - 🔭 Currently building **my personal portfolio website**
 - 🌱 Currently learning **system design and cloud deployment**
